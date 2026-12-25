@@ -1,0 +1,26 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:1:1-4:12
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:1:1-4:12
+	package
+		INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:2:5-72
+	android:name
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:2:22-69
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:3:5-101
+	android:maxSdkVersion
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:3:72-98
+	android:name
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml:3:22-71
+uses-sdk
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/AndroidManifest.xml

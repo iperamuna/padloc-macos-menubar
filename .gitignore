@@ -1,0 +1,6 @@
+# Build artifacts
+src-tauri/target/
+*.app/
+*.dmg
+.DS_Store
+dist/

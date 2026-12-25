@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="app.padloc.plugins.sharing" >
+
+    <uses-sdk android:minSdkVersion="24" />
+
+    <application>
+        <provider
+            android:name="app.padloc.plugins.sharing.PadlocShareProvider"
+            android:authorities="${applicationId}.padloc.share"
+            android:exported="false"
+            android:grantUriPermissions="true" >
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/padloc_share_paths" />
+        </provider>
+    </application>
+
+</manifest>

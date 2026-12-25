@@ -1,0 +1,13 @@
+{
+    "identifier": "main",
+    "description": "Core permissions for the Siyalude Vault macOS menubar app.",
+    "windows": ["main"],
+    "permissions": [
+        "core:default",
+        "process:allow-restart",
+        "biometric-keystore:allow-biometric-status",
+        "biometric-keystore:allow-biometric-store",
+        "biometric-keystore:allow-biometric-get"
+    ],
+    "platforms": ["macOS", "windows", "linux"]
+}

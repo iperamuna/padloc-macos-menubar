@@ -1,0 +1,30 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="app.padloc.plugins.sharing" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+5-->INJECTED
+5-->INJECTED
+6
+7    <application>
+7-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:2:5-10:19
+8        <provider
+8-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:3:9-9:20
+9            android:name="app.padloc.plugins.sharing.PadlocShareProvider"
+9-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:4:13-74
+10            android:authorities="${applicationId}.padloc.share"
+10-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:5:13-64
+11            android:exported="false"
+11-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:6:13-37
+12            android:grantUriPermissions="true" >
+12-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:7:13-47
+13            <meta-data
+13-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:8:13-120
+14                android:name="android.support.FILE_PROVIDER_PATHS"
+14-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:8:24-74
+15                android:resource="@xml/padloc_share_paths" />
+15-->/Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:8:75-117
+16        </provider>
+17    </application>
+18
+19</manifest>

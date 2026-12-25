@@ -1,0 +1,34 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:1:1-11:12
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:1:1-11:12
+	package
+		INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:1:11-69
+application
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:2:5-10:19
+provider#app.padloc.plugins.sharing.PadlocShareProvider
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:3:9-9:20
+	android:grantUriPermissions
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:7:13-47
+	android:authorities
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:5:13-64
+	android:exported
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:6:13-37
+	android:name
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:4:13-74
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:8:13-120
+	android:resource
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:8:75-117
+	android:name
+		ADDED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml:8:24-74
+uses-sdk
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml
+INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/file-sharing/android/src/main/AndroidManifest.xml

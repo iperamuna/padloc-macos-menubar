@@ -1,0 +1,9 @@
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-pngs-0 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/build/generated/res/pngs/debug
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-updated_navigation_xml-1 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/build/generated/updated_navigation_xml/debug
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-mergeDebugResources-2 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-mergeDebugResources-3 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-debug-4 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/build/intermediates/merged_res/debug/mergeDebugResources
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-debug-5 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/build/intermediates/packaged_res/debug/packageDebugResources
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-debug-6 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/debug/res
+app.padloc.plugins.biometric.tauri-plugin-biometric-keystore-main-7 /Users/indunilperamuna/Development/Padloc Apps/Android/packages/tauri/plugins/biometric-keystore/android/src/main/res
+gradleHome-0 /Users/indunilperamuna/.gradle

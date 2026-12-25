@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schema.tauri.app/config/2",
+    "productName": "Siyalude Vault",
+    "version": "4.4.0",
+    "identifier": "io.siyalude.vault.menubar",
+    "build": {
+        "frontendDist": "../dist"
+    },
+    "app": {
+        "windows": [
+            {
+                "label": "main",
+                "title": "Siyalude Vault",
+                "width": 420,
+                "height": 680,
+                "minWidth": 360,
+                "minHeight": 500,
+                "resizable": true,
+                "fullscreen": false,
+                "visible": false,
+                "alwaysOnTop": true,
+                "skipTaskbar": true,
+                "titleBarStyle": "Overlay",
+                "hiddenTitle": true
+            }
+        ],
+        "security": {
+            "csp": null
+        }
+    },
+    "bundle": {
+        "active": true,
+        "targets": ["app"],
+        "category": "Productivity",
+        "macOS": {
+            "minimumSystemVersion": "11.0"
+        },
+        "icon": [
+            "icons/32x32.png",
+            "icons/128x128.png",
+            "icons/128x128@2x.png",
+            "icons/icon.icns",
+            "icons/icon.png"
+        ]
+    }
+}

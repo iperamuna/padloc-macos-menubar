@@ -1,0 +1,2 @@
+app.padloc.plugins.sharing
+xml padloc_share_paths

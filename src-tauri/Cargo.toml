@@ -1,0 +1,37 @@
+[package]
+name = "siyalude-vault-menubar"
+version = "4.4.0"
+description = "Siyalude Vault (Padloc) macOS Menubar App"
+authors = ["Siyalude"]
+edition = "2021"
+build = "src/build.rs"
+
+[lib]
+name = "siyalude_vault_menubar_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+serde_json = "1"
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-clipboard-manager = "=2.5.0"
+tauri-plugin-opener = "=2.7.2"
+tauri-plugin-os = "=2.4.0"
+tauri-plugin-process = "2"
+tauri-plugin-privacy-cover = { path = "../plugins/privacy-cover" }
+tauri-plugin-biometric-keystore = { path = "../plugins/biometric-keystore" }
+tauri-plugin-file-sharing = { path = "../plugins/file-sharing" }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+incremental = false
+opt-level = "s"
+strip = true
