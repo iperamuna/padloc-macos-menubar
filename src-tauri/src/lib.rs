@@ -119,9 +119,6 @@ pub fn run() {
             if let Some(window) = app.get_webview_window("main") {
                 let win_clone = window.clone();
                 window.on_window_event(move |event| match event {
-                    WindowEvent::Focused(false) => {
-                        hide_and_lock(&win_clone);
-                    }
                     WindowEvent::CloseRequested { api, .. } => {
                         api.prevent_close();
                         hide_and_lock(&win_clone);

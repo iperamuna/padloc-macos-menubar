@@ -18,10 +18,10 @@
                 "resizable": true,
                 "fullscreen": false,
                 "visible": false,
-                "alwaysOnTop": true,
+                "alwaysOnTop": false,
                 "skipTaskbar": true,
-                "titleBarStyle": "Overlay",
-                "hiddenTitle": true
+                "titleBarStyle": "Visible",
+                "hiddenTitle": false
             }
         ],
         "security": {
